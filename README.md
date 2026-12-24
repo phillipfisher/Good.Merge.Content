@@ -13,4 +13,14 @@ The engine repository [Good.Merge](https://github.com/phillipfisher/Good.Merge) 
 - [Design and validation report](docs/GARDEN.md)
 - [Content catalog](catalog.json)
 
-Protocol baseline pinned to [Good.Merge commit 2b5b092](https://github.com/phillipfisher/Good.Merge/tree/2b5b092080af08dd8c0779c379f8dda0cddda9b5). This is the first content candidate, not a claim of successful gameplay in an existing application; engine and full runtime validator remain future work. No theme is required or included. All included game art was generated specifically for Good Merge and mechanically exported as transparent PNG sprites. The preview is composed from the actual packaged sprites, not a separately invented scene.
+Protocol baseline pinned to [Good.Merge commit 2b5b092](https://github.com/phillipfisher/Good.Merge/tree/2b5b092080af08dd8c0779c379f8dda0cddda9b5). This is the first content candidate, not a claim of successful gameplay in an existing application; engine and full runtime validator remain future work. No theme is required or included in the base zone archive. All included game art was generated specifically for Good Merge and mechanically exported as transparent PNG sprites. The preview is composed from the actual packaged sprites, not a separately invented scene.
+
+## Optional theme — Christmas Garden
+
+[Theme package](packages/garden-christmas-1.0.0.goodmergetheme) · [Source](themes/garden/christmas) · [Design and validation report](docs/CHRISTMAS-GARDEN.md)
+
+| Original Garden | Christmas Garden |
+| --- | --- |
+| ![Original Garden assembled preview](zones/garden/assets/environment/preview.png) | ![Christmas Garden assembled preview](themes/garden/christmas/assets/environment/preview.png) |
+
+Same zone, same structures and placement, same gameplay; the Christmas asset pack is independently downloadable and removable. The base archive is unchanged. All 33 merge-board item and generator appearances fall back to the base zone. This is a pre-engine content candidate, not an app release.

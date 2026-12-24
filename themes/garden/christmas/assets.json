@@ -1,0 +1,114 @@
+{
+  "decor.flowers.tulip": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.tulip.png"
+  },
+  "decor.flowers.sunflower": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.sunflower.png"
+  },
+  "decor.flowers.rose": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.rose.png"
+  },
+  "decor.paths.stone": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.stone.png"
+  },
+  "decor.paths.wood": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.wood.png"
+  },
+  "decor.paths.floral": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.floral.png"
+  },
+  "decor.vegetables.raised": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.raised.png"
+  },
+  "decor.vegetables.tomato": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.tomato.png"
+  },
+  "decor.vegetables.pumpkin": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.pumpkin.png"
+  },
+  "decor.greenhouse.victorian": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.victorian.png"
+  },
+  "decor.greenhouse.rustic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.rustic.png"
+  },
+  "decor.greenhouse.modern": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.modern.png"
+  },
+  "decor.fountain.classic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.classic.png"
+  },
+  "decor.fountain.waterfall": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.waterfall.png"
+  },
+  "decor.fountain.zen": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.zen.png"
+  },
+  "decor.pavilion.gazebo": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.gazebo.png"
+  },
+  "decor.pavilion.pergola": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.pergola.png"
+  },
+  "decor.pavilion.picnic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.picnic.png"
+  },
+  "decor.extra.bench": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.bench.png"
+  },
+  "decor.extra.planter": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.planter.png"
+  },
+  "decor.extra.birdbath": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.birdbath.png"
+  },
+  "decor.extra.scarecrow": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.scarecrow.png"
+  },
+  "decor.extra.lamp": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.lamp.png"
+  },
+  "decor.extra.trellis": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.trellis.png"
+  },
+  "decor.extra.table": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.table.png"
+  },
+  "decor.extra.statue": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.statue.png"
+  },
+  "world.terrain": {
+    "kind": "image",
+    "path": "assets/environment/terrain.png"
+  },
+  "world.preview": {
+    "kind": "image",
+    "path": "assets/environment/preview.png"
+  }
+}
