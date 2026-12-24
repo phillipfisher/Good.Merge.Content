@@ -1,0 +1,612 @@
+{
+  "flower.seed": {
+    "kind": "image",
+    "path": "assets/items/flower.seed.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.seedling": {
+    "kind": "image",
+    "path": "assets/items/flower.seedling.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.tulip": {
+    "kind": "image",
+    "path": "assets/items/flower.tulip.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.sunflower": {
+    "kind": "image",
+    "path": "assets/items/flower.sunflower.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.rose": {
+    "kind": "image",
+    "path": "assets/items/flower.rose.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.tulip-bunch": {
+    "kind": "image",
+    "path": "assets/items/flower.tulip-bunch.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.sunflower-bunch": {
+    "kind": "image",
+    "path": "assets/items/flower.sunflower-bunch.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.rose-bunch": {
+    "kind": "image",
+    "path": "assets/items/flower.rose-bunch.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.tulip-display": {
+    "kind": "image",
+    "path": "assets/items/flower.tulip-display.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.sunflower-display": {
+    "kind": "image",
+    "path": "assets/items/flower.sunflower-display.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "flower.rose-display": {
+    "kind": "image",
+    "path": "assets/items/flower.rose-display.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "generator.seeds": {
+    "kind": "image",
+    "path": "assets/generators/generator.seeds.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "material.bundle": {
+    "kind": "image",
+    "path": "assets/items/material.bundle.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "material.building": {
+    "kind": "image",
+    "path": "assets/items/material.building.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "material.panel": {
+    "kind": "image",
+    "path": "assets/items/material.panel.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "material.frame": {
+    "kind": "image",
+    "path": "assets/items/material.frame.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "material.kit": {
+    "kind": "image",
+    "path": "assets/items/material.kit.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.seed": {
+    "kind": "image",
+    "path": "assets/items/vegetable.seed.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.sprout": {
+    "kind": "image",
+    "path": "assets/items/vegetable.sprout.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.carrot": {
+    "kind": "image",
+    "path": "assets/items/vegetable.carrot.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.tomato": {
+    "kind": "image",
+    "path": "assets/items/vegetable.tomato.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.pumpkin": {
+    "kind": "image",
+    "path": "assets/items/vegetable.pumpkin.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.carrot-basket": {
+    "kind": "image",
+    "path": "assets/items/vegetable.carrot-basket.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.tomato-basket": {
+    "kind": "image",
+    "path": "assets/items/vegetable.tomato-basket.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.pumpkin-basket": {
+    "kind": "image",
+    "path": "assets/items/vegetable.pumpkin-basket.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.carrot-crate": {
+    "kind": "image",
+    "path": "assets/items/vegetable.carrot-crate.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.tomato-crate": {
+    "kind": "image",
+    "path": "assets/items/vegetable.tomato-crate.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "vegetable.pumpkin-crate": {
+    "kind": "image",
+    "path": "assets/items/vegetable.pumpkin-crate.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "crafted.flower-box": {
+    "kind": "image",
+    "path": "assets/items/crafted.flower-box.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "crafted.produce-stand": {
+    "kind": "image",
+    "path": "assets/items/crafted.produce-stand.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "crafted.trellis": {
+    "kind": "image",
+    "path": "assets/items/crafted.trellis.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "generator.materials": {
+    "kind": "image",
+    "path": "assets/generators/generator.materials.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "generator.vegetables": {
+    "kind": "image",
+    "path": "assets/generators/generator.vegetables.png",
+    "logicalWidth": 192,
+    "logicalHeight": 192,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "decor.flowers.tulip": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.tulip.png",
+    "logicalWidth": 624,
+    "logicalHeight": 425,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95413
+    }
+  },
+  "decor.flowers.sunflower": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.sunflower.png",
+    "logicalWidth": 624,
+    "logicalHeight": 462,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95781
+    }
+  },
+  "decor.flowers.rose": {
+    "kind": "image",
+    "path": "assets/decorations/decor.flowers.rose.png",
+    "logicalWidth": 626,
+    "logicalHeight": 444,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.95595
+    }
+  },
+  "decor.paths.stone": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.stone.png",
+    "logicalWidth": 563,
+    "logicalHeight": 377,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.95327
+    }
+  },
+  "decor.paths.wood": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.wood.png",
+    "logicalWidth": 563,
+    "logicalHeight": 371,
+    "anchor": {
+      "x": 0.49844,
+      "y": 0.95261
+    }
+  },
+  "decor.paths.floral": {
+    "kind": "image",
+    "path": "assets/decorations/decor.paths.floral.png",
+    "logicalWidth": 563,
+    "logicalHeight": 373,
+    "anchor": {
+      "x": 0.49844,
+      "y": 0.95283
+    }
+  },
+  "decor.vegetables.raised": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.raised.png",
+    "logicalWidth": 563,
+    "logicalHeight": 396,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.95556
+    }
+  },
+  "decor.vegetables.tomato": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.tomato.png",
+    "logicalWidth": 562,
+    "logicalHeight": 386,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95
+    }
+  },
+  "decor.vegetables.pumpkin": {
+    "kind": "image",
+    "path": "assets/decorations/decor.vegetables.pumpkin.png",
+    "logicalWidth": 563,
+    "logicalHeight": 387,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.95455
+    }
+  },
+  "decor.greenhouse.victorian": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.victorian.png",
+    "logicalWidth": 689,
+    "logicalHeight": 551,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.97266
+    }
+  },
+  "decor.greenhouse.rustic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.rustic.png",
+    "logicalWidth": 691,
+    "logicalHeight": 533,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96356
+    }
+  },
+  "decor.greenhouse.modern": {
+    "kind": "image",
+    "path": "assets/decorations/decor.greenhouse.modern.png",
+    "logicalWidth": 686,
+    "logicalHeight": 521,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95885
+    }
+  },
+  "decor.fountain.classic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.classic.png",
+    "logicalWidth": 501,
+    "logicalHeight": 385,
+    "anchor": {
+      "x": 0.49844,
+      "y": 0.95935
+    }
+  },
+  "decor.fountain.waterfall": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.waterfall.png",
+    "logicalWidth": 502,
+    "logicalHeight": 375,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95816
+    }
+  },
+  "decor.fountain.zen": {
+    "kind": "image",
+    "path": "assets/decorations/decor.fountain.zen.png",
+    "logicalWidth": 501,
+    "logicalHeight": 395,
+    "anchor": {
+      "x": 0.50156,
+      "y": 0.95635
+    }
+  },
+  "decor.pavilion.gazebo": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.gazebo.png",
+    "logicalWidth": 624,
+    "logicalHeight": 491,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95635
+    }
+  },
+  "decor.pavilion.pergola": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.pergola.png",
+    "logicalWidth": 624,
+    "logicalHeight": 466,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95397
+    }
+  },
+  "decor.pavilion.picnic": {
+    "kind": "image",
+    "path": "assets/decorations/decor.pavilion.picnic.png",
+    "logicalWidth": 624,
+    "logicalHeight": 439,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95556
+    }
+  },
+  "decor.extra.bench": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.bench.png",
+    "logicalWidth": 188,
+    "logicalHeight": 151,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.9572
+    }
+  },
+  "decor.extra.planter": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.planter.png",
+    "logicalWidth": 127,
+    "logicalHeight": 145,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96562
+    }
+  },
+  "decor.extra.birdbath": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.birdbath.png",
+    "logicalWidth": 128,
+    "logicalHeight": 158,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96562
+    }
+  },
+  "decor.extra.scarecrow": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.scarecrow.png",
+    "logicalWidth": 128,
+    "logicalHeight": 159,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96562
+    }
+  },
+  "decor.extra.lamp": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.lamp.png",
+    "logicalWidth": 132,
+    "logicalHeight": 247,
+    "anchor": {
+      "x": 0.49708,
+      "y": 0.96562
+    }
+  },
+  "decor.extra.trellis": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.trellis.png",
+    "logicalWidth": 191,
+    "logicalHeight": 229,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96562
+    }
+  },
+  "decor.extra.table": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.table.png",
+    "logicalWidth": 248,
+    "logicalHeight": 205,
+    "anchor": {
+      "x": 0.49375,
+      "y": 0.95833
+    }
+  },
+  "decor.extra.statue": {
+    "kind": "image",
+    "path": "assets/decorations/decor.extra.statue.png",
+    "logicalWidth": 127,
+    "logicalHeight": 142,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.96562
+    }
+  },
+  "world.terrain": {
+    "kind": "image",
+    "path": "assets/environment/terrain.png",
+    "logicalWidth": 2560,
+    "logicalHeight": 1360,
+    "anchor": {
+      "x": 0.5,
+      "y": 0
+    }
+  },
+  "world.preview": {
+    "kind": "image",
+    "path": "assets/environment/preview.png",
+    "logicalWidth": 1024,
+    "logicalHeight": 697,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  }
+}

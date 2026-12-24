@@ -1,0 +1,123 @@
+[
+  {
+    "id": "challenge.flowers",
+    "nameKey": "challenge.flowers",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "flower.tulip",
+        "flower.sunflower",
+        "flower.rose"
+      ],
+      "target": 3
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.combinations",
+    "nameKey": "challenge.combinations",
+    "condition": {
+      "type": "recipesDiscovered",
+      "recipeIds": [
+        "merge.crafted.flower-box",
+        "merge.crafted.produce-stand",
+        "merge.crafted.trellis"
+      ],
+      "target": 3
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.orders",
+    "nameKey": "challenge.orders",
+    "condition": {
+      "type": "counter",
+      "statistic": "ordersCompleted",
+      "target": 25
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.fountain",
+    "nameKey": "challenge.fountain",
+    "condition": {
+      "type": "counter",
+      "statistic": "decorationsConstructed",
+      "target": 1,
+      "filterId": "decor.fountain.classic"
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.greenhouse",
+    "nameKey": "challenge.greenhouse",
+    "condition": {
+      "type": "counter",
+      "statistic": "decorationsConstructed",
+      "target": 1,
+      "filterId": "decor.greenhouse.victorian"
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.decorator",
+    "nameKey": "challenge.decorator",
+    "condition": {
+      "type": "counter",
+      "statistic": "decorationsPlaced",
+      "target": 10
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.builder",
+    "nameKey": "challenge.builder",
+    "condition": {
+      "type": "counter",
+      "statistic": "projectsCompleted",
+      "target": 6
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.encyclopedia",
+    "nameKey": "challenge.encyclopedia",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "flower.seed",
+        "flower.seedling",
+        "flower.tulip",
+        "flower.tulip-bunch",
+        "flower.tulip-display",
+        "flower.sunflower",
+        "flower.sunflower-bunch",
+        "flower.sunflower-display",
+        "flower.rose",
+        "flower.rose-bunch",
+        "flower.rose-display",
+        "material.bundle",
+        "material.building",
+        "material.panel",
+        "material.frame",
+        "material.kit",
+        "vegetable.seed",
+        "vegetable.sprout",
+        "vegetable.carrot",
+        "vegetable.carrot-basket",
+        "vegetable.carrot-crate",
+        "vegetable.tomato",
+        "vegetable.tomato-basket",
+        "vegetable.tomato-crate",
+        "vegetable.pumpkin",
+        "vegetable.pumpkin-basket",
+        "vegetable.pumpkin-crate",
+        "crafted.flower-box",
+        "crafted.produce-stand",
+        "crafted.trellis"
+      ],
+      "target": 30
+    },
+    "rewardIds": []
+  }
+]

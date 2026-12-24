@@ -1,0 +1,29 @@
+{
+  "width": 6,
+  "height": 6,
+  "initialStorageSlots": 0,
+  "allowRecycling": true,
+  "blockedCells": [],
+  "initialPlacements": [
+    {
+      "x": 0,
+      "y": 0,
+      "generatorId": "generator.seeds"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "itemId": "flower.seed"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "itemId": "flower.seed"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "itemId": "flower.seedling"
+    }
+  ]
+}

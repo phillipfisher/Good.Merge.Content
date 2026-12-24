@@ -1,0 +1,506 @@
+[
+  {
+    "id": "decor.flowers.tulip",
+    "nameKey": "decor.flowers.tulip",
+    "assetId": "decor.flowers.tulip",
+    "requirements": [
+      {
+        "itemId": "flower.tulip-bunch",
+        "quantity": 1
+      },
+      {
+        "itemId": "flower.seedling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.flowers.sunflower",
+    "nameKey": "decor.flowers.sunflower",
+    "assetId": "decor.flowers.sunflower",
+    "requirements": [
+      {
+        "itemId": "flower.sunflower-bunch",
+        "quantity": 1
+      },
+      {
+        "itemId": "flower.seedling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.flowers.rose",
+    "nameKey": "decor.flowers.rose",
+    "assetId": "decor.flowers.rose",
+    "requirements": [
+      {
+        "itemId": "flower.rose-bunch",
+        "quantity": 1
+      },
+      {
+        "itemId": "flower.seedling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.paths.stone",
+    "nameKey": "decor.paths.stone",
+    "assetId": "decor.paths.stone",
+    "requirements": [
+      {
+        "itemId": "material.panel",
+        "quantity": 2
+      },
+      {
+        "itemId": "material.building",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.paths.wood",
+    "nameKey": "decor.paths.wood",
+    "assetId": "decor.paths.wood",
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.paths.floral",
+    "nameKey": "decor.paths.floral",
+    "assetId": "decor.paths.floral",
+    "requirements": [
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.flower-box",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.vegetables.raised",
+    "nameKey": "decor.vegetables.raised",
+    "assetId": "decor.vegetables.raised",
+    "requirements": [
+      {
+        "itemId": "vegetable.carrot-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.vegetables.tomato",
+    "nameKey": "decor.vegetables.tomato",
+    "assetId": "decor.vegetables.tomato",
+    "requirements": [
+      {
+        "itemId": "vegetable.tomato-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.panel",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.vegetables.pumpkin",
+    "nameKey": "decor.vegetables.pumpkin",
+    "assetId": "decor.vegetables.pumpkin",
+    "requirements": [
+      {
+        "itemId": "vegetable.pumpkin-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.panel",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.greenhouse.victorian",
+    "nameKey": "decor.greenhouse.victorian",
+    "assetId": "decor.greenhouse.victorian",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "tag": "flower-display",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.greenhouse.rustic",
+    "nameKey": "decor.greenhouse.rustic",
+    "assetId": "decor.greenhouse.rustic",
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 2
+      },
+      {
+        "itemId": "crafted.produce-stand",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.greenhouse.modern",
+    "nameKey": "decor.greenhouse.modern",
+    "assetId": "decor.greenhouse.modern",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "tag": "produce-basket",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.fountain.classic",
+    "nameKey": "decor.fountain.classic",
+    "assetId": "decor.fountain.classic",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "flower.rose-bunch",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.fountain.waterfall",
+    "nameKey": "decor.fountain.waterfall",
+    "assetId": "decor.fountain.waterfall",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.fountain.zen",
+    "nameKey": "decor.fountain.zen",
+    "assetId": "decor.fountain.zen",
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 2
+      },
+      {
+        "itemId": "crafted.flower-box",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.pavilion.gazebo",
+    "nameKey": "decor.pavilion.gazebo",
+    "assetId": "decor.pavilion.gazebo",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 2
+      },
+      {
+        "tag": "flower-display",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.pavilion.pergola",
+    "nameKey": "decor.pavilion.pergola",
+    "assetId": "decor.pavilion.pergola",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.trellis",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.pavilion.picnic",
+    "nameKey": "decor.pavilion.picnic",
+    "assetId": "decor.pavilion.picnic",
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.produce-stand",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [],
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent"
+  },
+  {
+    "id": "decor.extra.bench",
+    "nameKey": "decor.extra.bench",
+    "assetId": "decor.extra.bench",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.building",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.planter",
+    "nameKey": "decor.extra.planter",
+    "assetId": "decor.extra.planter",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "crafted.flower-box",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.birdbath",
+    "nameKey": "decor.extra.birdbath",
+    "assetId": "decor.extra.birdbath",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.scarecrow",
+    "nameKey": "decor.extra.scarecrow",
+    "assetId": "decor.extra.scarecrow",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "material.building",
+        "quantity": 1
+      },
+      {
+        "tag": "produce-basket",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.lamp",
+    "nameKey": "decor.extra.lamp",
+    "assetId": "decor.extra.lamp",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      },
+      {
+        "itemId": "material.building",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.trellis",
+    "nameKey": "decor.extra.trellis",
+    "assetId": "decor.extra.trellis",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "crafted.trellis",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.table",
+    "nameKey": "decor.extra.table",
+    "assetId": "decor.extra.table",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  },
+  {
+    "id": "decor.extra.statue",
+    "nameKey": "decor.extra.statue",
+    "assetId": "decor.extra.statue",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fountain"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "nameKey": "zone.garden",
+  "descriptionKey": "zone.garden-description",
+  "thumbnailAssetId": "world.preview",
+  "completionProjectIds": [
+    "project.flowers",
+    "project.paths",
+    "project.vegetables",
+    "project.greenhouse",
+    "project.fountain",
+    "project.pavilion"
+  ]
+}

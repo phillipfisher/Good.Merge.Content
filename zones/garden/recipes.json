@@ -1,0 +1,383 @@
+[
+  {
+    "id": "merge.flower.seedling",
+    "inputs": [
+      {
+        "itemId": "flower.seed",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.seedling",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.branch",
+    "inputs": [
+      {
+        "itemId": "flower.seedling",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.tulip",
+        "weight": 45
+      },
+      {
+        "itemId": "flower.sunflower",
+        "weight": 35
+      },
+      {
+        "itemId": "flower.rose",
+        "weight": 20
+      }
+    ],
+    "randomProtection": {
+      "mode": "activeOrderTarget",
+      "guaranteeAfterMisses": 5
+    }
+  },
+  {
+    "id": "merge.flower.tulip-bunch",
+    "inputs": [
+      {
+        "itemId": "flower.tulip",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.tulip-bunch",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.tulip-display",
+    "inputs": [
+      {
+        "itemId": "flower.tulip-bunch",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.tulip-display",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.sunflower-bunch",
+    "inputs": [
+      {
+        "itemId": "flower.sunflower",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.sunflower-bunch",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.sunflower-display",
+    "inputs": [
+      {
+        "itemId": "flower.sunflower-bunch",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.sunflower-display",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.rose-bunch",
+    "inputs": [
+      {
+        "itemId": "flower.rose",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.rose-bunch",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.flower.rose-display",
+    "inputs": [
+      {
+        "itemId": "flower.rose-bunch",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "flower.rose-display",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.material.building",
+    "inputs": [
+      {
+        "itemId": "material.bundle",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "material.building",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.material.panel",
+    "inputs": [
+      {
+        "itemId": "material.building",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "material.panel",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.material.frame",
+    "inputs": [
+      {
+        "itemId": "material.panel",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "material.frame",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.material.kit",
+    "inputs": [
+      {
+        "itemId": "material.frame",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "material.kit",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.sprout",
+    "inputs": [
+      {
+        "itemId": "vegetable.seed",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.sprout",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.branch",
+    "inputs": [
+      {
+        "itemId": "vegetable.sprout",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.carrot",
+        "weight": 45
+      },
+      {
+        "itemId": "vegetable.tomato",
+        "weight": 35
+      },
+      {
+        "itemId": "vegetable.pumpkin",
+        "weight": 20
+      }
+    ],
+    "randomProtection": {
+      "mode": "activeOrderTarget",
+      "guaranteeAfterMisses": 5
+    }
+  },
+  {
+    "id": "merge.vegetable.carrot-basket",
+    "inputs": [
+      {
+        "itemId": "vegetable.carrot",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.carrot-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.carrot-crate",
+    "inputs": [
+      {
+        "itemId": "vegetable.carrot-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.carrot-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.tomato-basket",
+    "inputs": [
+      {
+        "itemId": "vegetable.tomato",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.tomato-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.tomato-crate",
+    "inputs": [
+      {
+        "itemId": "vegetable.tomato-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.tomato-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.pumpkin-basket",
+    "inputs": [
+      {
+        "itemId": "vegetable.pumpkin",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.pumpkin-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.vegetable.pumpkin-crate",
+    "inputs": [
+      {
+        "itemId": "vegetable.pumpkin-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "vegetable.pumpkin-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.flower-box",
+    "inputs": [
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      },
+      {
+        "tag": "flower-bunch",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.flower-box",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.produce-stand",
+    "inputs": [
+      {
+        "itemId": "material.panel",
+        "quantity": 1
+      },
+      {
+        "tag": "produce-basket",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.produce-stand",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.trellis",
+    "inputs": [
+      {
+        "itemId": "material.frame",
+        "quantity": 1
+      },
+      {
+        "tag": "flower-bunch",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.trellis",
+        "weight": 1
+      }
+    ]
+  }
+]

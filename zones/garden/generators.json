@@ -1,0 +1,50 @@
+[
+  {
+    "id": "generator.seeds",
+    "nameKey": "generator.seeds",
+    "assetId": "generator.seeds",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "flower.seed",
+        "weight": 80
+      },
+      {
+        "itemId": "flower.seedling",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "generator.materials",
+    "nameKey": "generator.materials",
+    "assetId": "generator.materials",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "material.bundle",
+        "weight": 80
+      },
+      {
+        "itemId": "material.building",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "generator.vegetables",
+    "nameKey": "generator.vegetables",
+    "assetId": "generator.vegetables",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "vegetable.seed",
+        "weight": 80
+      },
+      {
+        "itemId": "vegetable.sprout",
+        "weight": 20
+      }
+    ]
+  }
+]

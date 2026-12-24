@@ -1,0 +1,96 @@
+[
+  {
+    "id": "project.flowers",
+    "nameKey": "project.flowers",
+    "slotId": "slot.flowers",
+    "prerequisites": [],
+    "decorations": [
+      "decor.flowers.tulip",
+      "decor.flowers.sunflower",
+      "decor.flowers.rose"
+    ],
+    "firstCompletionRewards": [
+      "reward.materials"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.paths",
+    "nameKey": "project.paths",
+    "slotId": "slot.paths",
+    "prerequisites": [
+      "project.flowers"
+    ],
+    "decorations": [
+      "decor.paths.stone",
+      "decor.paths.wood",
+      "decor.paths.floral"
+    ],
+    "firstCompletionRewards": [
+      "reward.vegetables"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.vegetables",
+    "nameKey": "project.vegetables",
+    "slotId": "slot.vegetables",
+    "prerequisites": [
+      "project.paths"
+    ],
+    "decorations": [
+      "decor.vegetables.raised",
+      "decor.vegetables.tomato",
+      "decor.vegetables.pumpkin"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.greenhouse",
+    "nameKey": "project.greenhouse",
+    "slotId": "slot.greenhouse",
+    "prerequisites": [
+      "project.vegetables"
+    ],
+    "decorations": [
+      "decor.greenhouse.victorian",
+      "decor.greenhouse.rustic",
+      "decor.greenhouse.modern"
+    ],
+    "firstCompletionRewards": [
+      "reward.storage"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.fountain",
+    "nameKey": "project.fountain",
+    "slotId": "slot.fountain",
+    "prerequisites": [
+      "project.greenhouse"
+    ],
+    "decorations": [
+      "decor.fountain.classic",
+      "decor.fountain.waterfall",
+      "decor.fountain.zen"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.pavilion",
+    "nameKey": "project.pavilion",
+    "slotId": "slot.pavilion",
+    "prerequisites": [
+      "project.fountain"
+    ],
+    "decorations": [
+      "decor.pavilion.gazebo",
+      "decor.pavilion.pergola",
+      "decor.pavilion.picnic"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  }
+]

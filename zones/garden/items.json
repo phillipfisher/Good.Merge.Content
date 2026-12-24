@@ -1,0 +1,380 @@
+[
+  {
+    "id": "flower.seed",
+    "nameKey": "flower.seed",
+    "assetId": "flower.seed",
+    "category": "flowers",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers"
+    ]
+  },
+  {
+    "id": "flower.seedling",
+    "nameKey": "flower.seedling",
+    "assetId": "flower.seedling",
+    "category": "flowers",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers"
+    ]
+  },
+  {
+    "id": "flower.tulip",
+    "nameKey": "flower.tulip",
+    "assetId": "flower.tulip",
+    "category": "flowers",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower"
+    ]
+  },
+  {
+    "id": "flower.tulip-bunch",
+    "nameKey": "flower.tulip-bunch",
+    "assetId": "flower.tulip-bunch",
+    "category": "flowers",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-bunch"
+    ]
+  },
+  {
+    "id": "flower.tulip-display",
+    "nameKey": "flower.tulip-display",
+    "assetId": "flower.tulip-display",
+    "category": "flowers",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-display"
+    ]
+  },
+  {
+    "id": "flower.sunflower",
+    "nameKey": "flower.sunflower",
+    "assetId": "flower.sunflower",
+    "category": "flowers",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower"
+    ]
+  },
+  {
+    "id": "flower.sunflower-bunch",
+    "nameKey": "flower.sunflower-bunch",
+    "assetId": "flower.sunflower-bunch",
+    "category": "flowers",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-bunch"
+    ]
+  },
+  {
+    "id": "flower.sunflower-display",
+    "nameKey": "flower.sunflower-display",
+    "assetId": "flower.sunflower-display",
+    "category": "flowers",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-display"
+    ]
+  },
+  {
+    "id": "flower.rose",
+    "nameKey": "flower.rose",
+    "assetId": "flower.rose",
+    "category": "flowers",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower"
+    ]
+  },
+  {
+    "id": "flower.rose-bunch",
+    "nameKey": "flower.rose-bunch",
+    "assetId": "flower.rose-bunch",
+    "category": "flowers",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-bunch"
+    ]
+  },
+  {
+    "id": "flower.rose-display",
+    "nameKey": "flower.rose-display",
+    "assetId": "flower.rose-display",
+    "category": "flowers",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "flowers",
+      "flower-display"
+    ]
+  },
+  {
+    "id": "material.bundle",
+    "nameKey": "material.bundle",
+    "assetId": "material.bundle",
+    "category": "materials",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "material"
+    ]
+  },
+  {
+    "id": "material.building",
+    "nameKey": "material.building",
+    "assetId": "material.building",
+    "category": "materials",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "material"
+    ]
+  },
+  {
+    "id": "material.panel",
+    "nameKey": "material.panel",
+    "assetId": "material.panel",
+    "category": "materials",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "material"
+    ]
+  },
+  {
+    "id": "material.frame",
+    "nameKey": "material.frame",
+    "assetId": "material.frame",
+    "category": "materials",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "material"
+    ]
+  },
+  {
+    "id": "material.kit",
+    "nameKey": "material.kit",
+    "assetId": "material.kit",
+    "category": "materials",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "material"
+    ]
+  },
+  {
+    "id": "vegetable.seed",
+    "nameKey": "vegetable.seed",
+    "assetId": "vegetable.seed",
+    "category": "vegetables",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables"
+    ]
+  },
+  {
+    "id": "vegetable.sprout",
+    "nameKey": "vegetable.sprout",
+    "assetId": "vegetable.sprout",
+    "category": "vegetables",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables"
+    ]
+  },
+  {
+    "id": "vegetable.carrot",
+    "nameKey": "vegetable.carrot",
+    "assetId": "vegetable.carrot",
+    "category": "vegetables",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce"
+    ]
+  },
+  {
+    "id": "vegetable.carrot-basket",
+    "nameKey": "vegetable.carrot-basket",
+    "assetId": "vegetable.carrot-basket",
+    "category": "vegetables",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-basket"
+    ]
+  },
+  {
+    "id": "vegetable.carrot-crate",
+    "nameKey": "vegetable.carrot-crate",
+    "assetId": "vegetable.carrot-crate",
+    "category": "vegetables",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-crate"
+    ]
+  },
+  {
+    "id": "vegetable.tomato",
+    "nameKey": "vegetable.tomato",
+    "assetId": "vegetable.tomato",
+    "category": "vegetables",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce"
+    ]
+  },
+  {
+    "id": "vegetable.tomato-basket",
+    "nameKey": "vegetable.tomato-basket",
+    "assetId": "vegetable.tomato-basket",
+    "category": "vegetables",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-basket"
+    ]
+  },
+  {
+    "id": "vegetable.tomato-crate",
+    "nameKey": "vegetable.tomato-crate",
+    "assetId": "vegetable.tomato-crate",
+    "category": "vegetables",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-crate"
+    ]
+  },
+  {
+    "id": "vegetable.pumpkin",
+    "nameKey": "vegetable.pumpkin",
+    "assetId": "vegetable.pumpkin",
+    "category": "vegetables",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce"
+    ]
+  },
+  {
+    "id": "vegetable.pumpkin-basket",
+    "nameKey": "vegetable.pumpkin-basket",
+    "assetId": "vegetable.pumpkin-basket",
+    "category": "vegetables",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-basket"
+    ]
+  },
+  {
+    "id": "vegetable.pumpkin-crate",
+    "nameKey": "vegetable.pumpkin-crate",
+    "assetId": "vegetable.pumpkin-crate",
+    "category": "vegetables",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "vegetables",
+      "produce-crate"
+    ]
+  },
+  {
+    "id": "crafted.flower-box",
+    "nameKey": "crafted.flower-box",
+    "assetId": "crafted.flower-box",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "crafted"
+    ]
+  },
+  {
+    "id": "crafted.produce-stand",
+    "nameKey": "crafted.produce-stand",
+    "assetId": "crafted.produce-stand",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "crafted"
+    ]
+  },
+  {
+    "id": "crafted.trellis",
+    "nameKey": "crafted.trellis",
+    "assetId": "crafted.trellis",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "crafted"
+    ]
+  }
+]

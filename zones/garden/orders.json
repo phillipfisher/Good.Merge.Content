@@ -1,0 +1,108 @@
+[
+  {
+    "id": "order.flowers",
+    "nameKey": "order.flowers",
+    "repeatable": true,
+    "weight": 5,
+    "requirements": [
+      {
+        "tag": "flower-bunch",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.vegetables"
+    ],
+    "rewardIds": [
+      "reward.order-flowers"
+    ]
+  },
+  {
+    "id": "order.market",
+    "nameKey": "order.market",
+    "repeatable": true,
+    "weight": 4,
+    "requirements": [
+      {
+        "tag": "produce-crate",
+        "quantity": 1
+      },
+      {
+        "tag": "produce-basket",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.vegetables"
+    ],
+    "rewardIds": [
+      "reward.order-market"
+    ]
+  },
+  {
+    "id": "order.party",
+    "nameKey": "order.party",
+    "repeatable": true,
+    "weight": 3,
+    "requirements": [
+      {
+        "tag": "flower-display",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.produce-stand",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.greenhouse"
+    ],
+    "rewardIds": [
+      "reward.order-party"
+    ]
+  },
+  {
+    "id": "order.landscaping",
+    "nameKey": "order.landscaping",
+    "repeatable": true,
+    "weight": 3,
+    "requirements": [
+      {
+        "itemId": "material.frame",
+        "quantity": 2
+      },
+      {
+        "itemId": "crafted.trellis",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.greenhouse"
+    ],
+    "rewardIds": [
+      "reward.order-landscaping"
+    ]
+  },
+  {
+    "id": "order.community",
+    "nameKey": "order.community",
+    "repeatable": true,
+    "weight": 2,
+    "requirements": [
+      {
+        "itemId": "material.kit",
+        "quantity": 1
+      },
+      {
+        "tag": "produce-basket",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.pavilion"
+    ],
+    "rewardIds": [
+      "reward.order-community"
+    ]
+  }
+]

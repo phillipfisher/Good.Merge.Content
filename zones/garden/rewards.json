@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reward.materials",
+    "actions": [
+      {
+        "type": "unlockGenerator",
+        "generatorId": "generator.materials"
+      }
+    ]
+  },
+  {
+    "id": "reward.vegetables",
+    "actions": [
+      {
+        "type": "unlockGenerator",
+        "generatorId": "generator.vegetables"
+      }
+    ]
+  },
+  {
+    "id": "reward.storage",
+    "actions": [
+      {
+        "type": "addStorageSlots",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "reward.order-flowers",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "id": "reward.order-market",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "id": "reward.order-party",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 125
+      }
+    ]
+  },
+  {
+    "id": "reward.order-landscaping",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 125
+      }
+    ]
+  },
+  {
+    "id": "reward.order-community",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 150
+      }
+    ]
+  }
+]
