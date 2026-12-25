@@ -40,7 +40,19 @@ About 27% more generator taps and merge actions in this synthetic model, not a p
 
 The source schema, manifest hashes, archive integrity, IDs, every unordered pair for recipe ambiguity, all project-style reachability at their own unlock stage, all placement rectangles and PNG sizes/transparency were checked offline. All actual cropped sprite sheets and the assembled preview were visually reviewed. The optional inventory planner uses weighted outcomes, focused branch guarantees, unique inventory consumption, incremental delivery, and finite board+storage capacity; it is not the C# engine nor a UI playtest.
 
-The validation workflow executes the **actual pinned C# CLI** on both packages, 200 complete-zone simulations each, and an actual generated save; see workflow logs for results. Device touch interaction, platform performance and elapsed human playtime still require playtesting.
+The exhaustive local inventory planner also completed all **6,561** style combinations (generator taps median 183, range 131–271; merges median 151, range 112–215; max board+storage occupancy 46, maximum recycled 11). A separate run delivered every style, movable decoration and order template after main completion.
+
+The [production validator workflow](https://github.com/phillipfisher/Good.Merge.Content/actions/runs/51722807113) passed on the exact candidate commit `91e5dccd1989016dae0b1505e3da582d8652f024`. The actual pinned C# CLI validated the source folder and archive, completed 200 of 200 seeded playthroughs for each package, and generated and validated a save with all eight farm projects complete and 12 decorations placed.
+
+| Real engine measure | Garden | Willowbrook Farm |
+| --- | ---: | ---: |
+| Completed runs | 200/200 | 200/200 |
+| Generator taps (median; range) | 145; 109–218 | 184; 139–255 |
+| Merges (median; range) | 123; 93–173 | 153; 119–208 |
+| Recycled (median; range) | 0; 0–2 | 0; 0–0 |
+| Peak board occupancy (median; range) | 21; 11–36 | 24; 12–36 |
+
+This gives about **27% more generator taps and 24% more merges** in the actual engine. The downloadable catalog uses format v2 to expose the real preview, while retaining Garden and Christmas metadata and bytes. Device touch interaction, platform performance and elapsed human playtime still require playtesting. No engine changes were made.
 
 ## Reproducibility
 

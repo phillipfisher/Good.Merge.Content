@@ -1,5 +1,5 @@
 {
-  "formatVersion": 1,
+  "formatVersion": 2,
   "zones": [
     {
       "zoneId": "7bade3e3-2a63-4db6-83fd-e8ee67969bd2",
@@ -10,6 +10,26 @@
       "url": "https://raw.githubusercontent.com/phillipfisher/Good.Merge.Content/main/packages/garden-1.0.0.goodmerge",
       "sizeBytes": 5442560,
       "sha256": "796b6ef66ff5f3a629519413702a59b9ddda8d23b14556ef73bd499d0a897617"
+    },
+    {
+      "zoneId": "39c1af87-c50a-43a2-a9b5-ba4bbbc071ba",
+      "prerequisites": [
+        "7bade3e3-2a63-4db6-83fd-e8ee67969bd2"
+      ],
+      "name": "Willowbrook Farm",
+      "description": "Grow orchards and grain, raise a barn, bake farm treats and bring a bustling farmers market to life.",
+      "contentVersion": "1.0.0",
+      "minimumEngineVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/phillipfisher/Good.Merge.Content/main/packages/willowbrook-farm-1.0.0.goodmerge",
+      "sizeBytes": 7840879,
+      "sha256": "dc687145acba8e00f2a75325be1f0c71a0dfed03563c6f519b2378291b3db178",
+      "preview": {
+        "url": "https://raw.githubusercontent.com/phillipfisher/Good.Merge.Content/main/zones/willowbrook-farm/assets/environment/preview.png",
+        "sizeBytes": 661738,
+        "sha256": "ec526b3d6a98f68d2f43d48c08f15ef63f5d70707088fd42dda52b037caee77f",
+        "width": 1024,
+        "height": 554
+      }
     }
   ],
   "themes": [
