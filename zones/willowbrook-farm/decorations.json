@@ -1,0 +1,728 @@
+[
+  {
+    "id": "decor.orchard.apple",
+    "nameKey": "decor.orchard.apple",
+    "assetId": "decor.orchard.apple",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "orchard.apple-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "orchard.sapling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.orchard.pear",
+    "nameKey": "decor.orchard.pear",
+    "assetId": "decor.orchard.pear",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "orchard.pear-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "orchard.sapling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.orchard.plum",
+    "nameKey": "decor.orchard.plum",
+    "assetId": "decor.orchard.plum",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "orchard.plum-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "orchard.sapling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.workshop.yard",
+    "nameKey": "decor.workshop.yard",
+    "assetId": "decor.workshop.yard",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 2
+      },
+      {
+        "itemId": "timber.logs",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.workshop.carpentry",
+    "nameKey": "decor.workshop.carpentry",
+    "assetId": "decor.workshop.carpentry",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.twigs",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.workshop.sawmill",
+    "nameKey": "decor.workshop.sawmill",
+    "assetId": "decor.workshop.sawmill",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "tag": "fruit",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.fields.wheat",
+    "nameKey": "decor.fields.wheat",
+    "assetId": "decor.fields.wheat",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "grain.wheat-bundle",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.fields.corn",
+    "nameKey": "decor.fields.corn",
+    "assetId": "decor.fields.corn",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "grain.corn-bundle",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.fields.mixed",
+    "nameKey": "decor.fields.mixed",
+    "assetId": "decor.fields.mixed",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "tag": "grain-bundle",
+        "quantity": 2
+      },
+      {
+        "itemId": "timber.logs",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.barn.red",
+    "nameKey": "decor.barn.red",
+    "assetId": "decor.barn.red",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.kit",
+        "quantity": 1
+      },
+      {
+        "tag": "grain-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.barn.timber",
+    "nameKey": "decor.barn.timber",
+    "assetId": "decor.barn.timber",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 2
+      },
+      {
+        "tag": "fruit-basket",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.barn.stone",
+    "nameKey": "decor.barn.stone",
+    "assetId": "decor.barn.stone",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.fence",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.dairy.cottage",
+    "nameKey": "decor.dairy.cottage",
+    "assetId": "decor.dairy.cottage",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "dairy.cheese-bundle",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.dairy.shed",
+    "nameKey": "decor.dairy.shed",
+    "assetId": "decor.dairy.shed",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "dairy.butter-bundle",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.dairy.stone",
+    "nameKey": "decor.dairy.stone",
+    "assetId": "decor.dairy.stone",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "tag": "dairy-bundle",
+        "quantity": 2
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.mill.stone",
+    "nameKey": "decor.mill.stone",
+    "assetId": "decor.mill.stone",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "grain.wheat-crate",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.mill.red",
+    "nameKey": "decor.mill.red",
+    "assetId": "decor.mill.red",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "grain.corn-crate",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.mill.water",
+    "nameKey": "decor.mill.water",
+    "assetId": "decor.mill.water",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "tag": "grain-crate",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.kit",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.bakery.brick",
+    "nameKey": "decor.bakery.brick",
+    "assetId": "decor.bakery.brick",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "crafted.pie",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.bakery.thatched",
+    "nameKey": "decor.bakery.thatched",
+    "assetId": "decor.bakery.thatched",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "crafted.cornbread",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.bakery.cottage",
+    "nameKey": "decor.bakery.cottage",
+    "assetId": "decor.bakery.cottage",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "crafted.pie",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.cornbread",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.market.pavilion",
+    "nameKey": "decor.market.pavilion",
+    "assetId": "decor.market.pavilion",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.hamper",
+        "quantity": 1
+      },
+      {
+        "tag": "grain-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.market.stalls",
+    "nameKey": "decor.market.stalls",
+    "assetId": "decor.market.stalls",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.hamper",
+        "quantity": 1
+      },
+      {
+        "tag": "fruit-crate",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.market.hall",
+    "nameKey": "decor.market.hall",
+    "assetId": "decor.market.hall",
+    "placementType": "fixedSlot",
+    "unlockPolicy": "permanent",
+    "requirements": [
+      {
+        "itemId": "timber.kit",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.hamper",
+        "quantity": 1
+      },
+      {
+        "tag": "dairy-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "id": "decor.extra.bench",
+    "nameKey": "decor.extra.bench",
+    "assetId": "decor.extra.bench",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.logs",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ]
+  },
+  {
+    "id": "decor.extra.well",
+    "nameKey": "decor.extra.well",
+    "assetId": "decor.extra.well",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  },
+  {
+    "id": "decor.extra.hay",
+    "nameKey": "decor.extra.hay",
+    "assetId": "decor.extra.hay",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "grain.wheat-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  },
+  {
+    "id": "decor.extra.scarecrow",
+    "nameKey": "decor.extra.scarecrow",
+    "assetId": "decor.extra.scarecrow",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.logs",
+        "quantity": 1
+      },
+      {
+        "itemId": "grain.wheat",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  },
+  {
+    "id": "decor.extra.cart",
+    "nameKey": "decor.extra.cart",
+    "assetId": "decor.extra.cart",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "tag": "fruit-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ]
+  },
+  {
+    "id": "decor.extra.coop",
+    "nameKey": "decor.extra.coop",
+    "assetId": "decor.extra.coop",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.fence",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ]
+  },
+  {
+    "id": "decor.extra.barrel",
+    "nameKey": "decor.extra.barrel",
+    "assetId": "decor.extra.barrel",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.logs",
+        "quantity": 1
+      },
+      {
+        "itemId": "orchard.sapling",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  },
+  {
+    "id": "decor.extra.fence",
+    "nameKey": "decor.extra.fence",
+    "assetId": "decor.extra.fence",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "crafted.fence",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ]
+  },
+  {
+    "id": "decor.extra.trough",
+    "nameKey": "decor.extra.trough",
+    "assetId": "decor.extra.trough",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ]
+  },
+  {
+    "id": "decor.extra.wheel",
+    "nameKey": "decor.extra.wheel",
+    "assetId": "decor.extra.wheel",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  },
+  {
+    "id": "decor.extra.picnic",
+    "nameKey": "decor.extra.picnic",
+    "assetId": "decor.extra.picnic",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "requirements": [
+      {
+        "itemId": "crafted.pie",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.bakery"
+    ]
+  },
+  {
+    "id": "decor.extra.beehive",
+    "nameKey": "decor.extra.beehive",
+    "assetId": "decor.extra.beehive",
+    "placementType": "freePlacement",
+    "unlockPolicy": "perInstance",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "requirements": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      },
+      {
+        "tag": "fruit",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "allowMirror": true
+  }
+]

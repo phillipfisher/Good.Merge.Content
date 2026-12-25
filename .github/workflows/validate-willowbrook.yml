@@ -1,0 +1,67 @@
+name: Validate Willowbrook Farm
+on:
+  push:
+    branches: [main]
+    paths:
+      - zones/willowbrook-farm/**
+      - packages/willowbrook-farm-*.goodmerge
+      - .github/workflows/validate-willowbrook.yml
+      - tools/**
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: content
+      - uses: actions/checkout@v4
+        with:
+          repository: phillipfisher/Good.Merge
+          ref: d0f187716598f172ff172c4e7a5e375cf3a3a6f2
+          path: engine
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: engine/global.json
+      - name: Verify package mirrors source bytes
+        working-directory: content
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, zipfile
+          root = Path('zones/willowbrook-farm')
+          package = Path('packages/willowbrook-farm-1.0.0.goodmerge')
+          manifest = json.loads((root/'manifest.json').read_text())
+          with zipfile.ZipFile(package) as z:
+              assert z.testzip() is None
+              assert len(z.namelist()) == len(set(z.namelist()))
+              assert set(z.namelist()) == set(manifest['files']) | {'manifest.json'}
+              assert set(z.namelist()) == {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}
+              for f in z.namelist():
+                  assert z.read(f) == (root/f).read_bytes(), f
+                  if f != 'manifest.json':
+                      assert hashlib.sha256(z.read(f)).hexdigest() == manifest['files'][f], f
+          print(package.stat().st_size, hashlib.sha256(package.read_bytes()).hexdigest())
+          PY
+      - name: Build pinned production validator
+        working-directory: engine
+        run: dotnet build src/Good.Merge.Cli -c Release
+      - name: Validate the farm and Garden packages
+        working-directory: engine
+        run: |
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- validate ../content/zones/willowbrook-farm
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- validate ../content/packages/willowbrook-farm-1.0.0.goodmerge
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- validate ../content/packages/garden-1.0.0.goodmerge
+      - name: Real engine progression simulations
+        working-directory: engine
+        run: |
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- simulate ../content/packages/garden-1.0.0.goodmerge 200
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- simulate ../content/packages/willowbrook-farm-1.0.0.goodmerge 200
+      - name: Generate and validate an actual save
+        working-directory: engine
+        run: |
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- testsave ../content/packages/willowbrook-farm-1.0.0.goodmerge "${RUNNER_TEMP}/farm.goodmergesave" 100000
+          dotnet run --project src/Good.Merge.Cli -c Release --no-build -- validate "${RUNNER_TEMP}/farm.goodmergesave"

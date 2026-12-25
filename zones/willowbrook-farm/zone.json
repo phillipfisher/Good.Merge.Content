@@ -1,0 +1,15 @@
+{
+  "nameKey": "zone.willowbrook-farm",
+  "descriptionKey": "zone.willowbrook-farm-description",
+  "thumbnailAssetId": "world.preview",
+  "completionProjectIds": [
+    "project.orchard",
+    "project.workshop",
+    "project.fields",
+    "project.barn",
+    "project.dairy",
+    "project.mill",
+    "project.bakery",
+    "project.market"
+  ]
+}

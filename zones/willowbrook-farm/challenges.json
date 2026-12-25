@@ -1,0 +1,158 @@
+[
+  {
+    "id": "challenge.fruit",
+    "nameKey": "challenge.fruit",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "orchard.apple",
+        "orchard.pear",
+        "orchard.plum"
+      ],
+      "target": 3
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.grain",
+    "nameKey": "challenge.grain",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "grain.wheat",
+        "grain.corn"
+      ],
+      "target": 2
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.dairy",
+    "nameKey": "challenge.dairy",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "dairy.butter",
+        "dairy.cheese"
+      ],
+      "target": 2
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.craft",
+    "nameKey": "challenge.craft",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "crafted.fence",
+        "crafted.pie",
+        "crafted.cornbread",
+        "crafted.hamper"
+      ],
+      "target": 4
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.builder",
+    "nameKey": "challenge.builder",
+    "condition": {
+      "type": "counter",
+      "statistic": "projectsCompleted",
+      "target": 8
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.decorator",
+    "nameKey": "challenge.decorator",
+    "condition": {
+      "type": "counter",
+      "statistic": "decorationsPlaced",
+      "target": 15
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.orders",
+    "nameKey": "challenge.orders",
+    "condition": {
+      "type": "counter",
+      "statistic": "ordersCompleted",
+      "target": 30
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.market",
+    "nameKey": "challenge.market",
+    "condition": {
+      "type": "counter",
+      "statistic": "pointsEarned",
+      "target": 1500
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.orchard",
+    "nameKey": "challenge.orchard",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "orchard.apple-crate",
+        "orchard.pear-crate",
+        "orchard.plum-crate"
+      ],
+      "target": 3
+    },
+    "rewardIds": []
+  },
+  {
+    "id": "challenge.collection",
+    "nameKey": "challenge.collection",
+    "condition": {
+      "type": "itemsDiscovered",
+      "itemIds": [
+        "orchard.pips",
+        "orchard.sapling",
+        "orchard.apple",
+        "orchard.apple-basket",
+        "orchard.apple-crate",
+        "orchard.pear",
+        "orchard.pear-basket",
+        "orchard.pear-crate",
+        "orchard.plum",
+        "orchard.plum-basket",
+        "orchard.plum-crate",
+        "timber.twigs",
+        "timber.logs",
+        "timber.planks",
+        "timber.frame",
+        "timber.kit",
+        "grain.seed",
+        "grain.sprout",
+        "grain.wheat",
+        "grain.wheat-bundle",
+        "grain.wheat-crate",
+        "grain.corn",
+        "grain.corn-bundle",
+        "grain.corn-crate",
+        "dairy.pail",
+        "dairy.jug",
+        "dairy.butter",
+        "dairy.butter-bundle",
+        "dairy.butter-crate",
+        "dairy.cheese",
+        "dairy.cheese-bundle",
+        "dairy.cheese-crate",
+        "crafted.fence",
+        "crafted.pie",
+        "crafted.cornbread",
+        "crafted.hamper"
+      ],
+      "target": 36
+    },
+    "rewardIds": []
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "project.orchard",
+    "nameKey": "project.orchard",
+    "slotId": "slot.orchard",
+    "prerequisites": [],
+    "decorations": [
+      "decor.orchard.apple",
+      "decor.orchard.pear",
+      "decor.orchard.plum"
+    ],
+    "firstCompletionRewards": [
+      "reward.timber"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.workshop",
+    "nameKey": "project.workshop",
+    "slotId": "slot.workshop",
+    "prerequisites": [
+      "project.orchard"
+    ],
+    "decorations": [
+      "decor.workshop.yard",
+      "decor.workshop.carpentry",
+      "decor.workshop.sawmill"
+    ],
+    "firstCompletionRewards": [
+      "reward.grain"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.fields",
+    "nameKey": "project.fields",
+    "slotId": "slot.fields",
+    "prerequisites": [
+      "project.workshop"
+    ],
+    "decorations": [
+      "decor.fields.wheat",
+      "decor.fields.corn",
+      "decor.fields.mixed"
+    ],
+    "firstCompletionRewards": [
+      "reward.storage"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.barn",
+    "nameKey": "project.barn",
+    "slotId": "slot.barn",
+    "prerequisites": [
+      "project.fields"
+    ],
+    "decorations": [
+      "decor.barn.red",
+      "decor.barn.timber",
+      "decor.barn.stone"
+    ],
+    "firstCompletionRewards": [
+      "reward.dairy"
+    ],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.dairy",
+    "nameKey": "project.dairy",
+    "slotId": "slot.dairy",
+    "prerequisites": [
+      "project.barn"
+    ],
+    "decorations": [
+      "decor.dairy.cottage",
+      "decor.dairy.shed",
+      "decor.dairy.stone"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.mill",
+    "nameKey": "project.mill",
+    "slotId": "slot.mill",
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "decorations": [
+      "decor.mill.stone",
+      "decor.mill.red",
+      "decor.mill.water"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.bakery",
+    "nameKey": "project.bakery",
+    "slotId": "slot.bakery",
+    "prerequisites": [
+      "project.mill"
+    ],
+    "decorations": [
+      "decor.bakery.brick",
+      "decor.bakery.thatched",
+      "decor.bakery.cottage"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  },
+  {
+    "id": "project.market",
+    "nameKey": "project.market",
+    "slotId": "slot.market",
+    "prerequisites": [
+      "project.bakery"
+    ],
+    "decorations": [
+      "decor.market.pavilion",
+      "decor.market.stalls",
+      "decor.market.hall"
+    ],
+    "firstCompletionRewards": [],
+    "renovationAllowed": true
+  }
+]

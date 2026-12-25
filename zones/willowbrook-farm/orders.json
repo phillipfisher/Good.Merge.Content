@@ -1,0 +1,152 @@
+[
+  {
+    "id": "order.fruit",
+    "nameKey": "order.fruit",
+    "repeatable": true,
+    "weight": 5,
+    "requirements": [
+      {
+        "tag": "fruit-basket",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.workshop"
+    ],
+    "rewardIds": [
+      "reward.order-fruit"
+    ]
+  },
+  {
+    "id": "order.timber",
+    "nameKey": "order.timber",
+    "repeatable": true,
+    "weight": 4,
+    "requirements": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 1
+      },
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fields"
+    ],
+    "rewardIds": [
+      "reward.order-timber"
+    ]
+  },
+  {
+    "id": "order.harvest",
+    "nameKey": "order.harvest",
+    "repeatable": true,
+    "weight": 4,
+    "requirements": [
+      {
+        "tag": "grain-crate",
+        "quantity": 1
+      },
+      {
+        "tag": "grain-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.fields"
+    ],
+    "rewardIds": [
+      "reward.order-harvest"
+    ]
+  },
+  {
+    "id": "order.dairy",
+    "nameKey": "order.dairy",
+    "repeatable": true,
+    "weight": 3,
+    "requirements": [
+      {
+        "tag": "dairy-bundle",
+        "quantity": 2
+      }
+    ],
+    "prerequisites": [
+      "project.dairy"
+    ],
+    "rewardIds": [
+      "reward.order-dairy"
+    ]
+  },
+  {
+    "id": "order.bakery",
+    "nameKey": "order.bakery",
+    "repeatable": true,
+    "weight": 3,
+    "requirements": [
+      {
+        "itemId": "crafted.pie",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.cornbread",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.bakery"
+    ],
+    "rewardIds": [
+      "reward.order-bakery"
+    ]
+  },
+  {
+    "id": "order.market",
+    "nameKey": "order.market",
+    "repeatable": true,
+    "weight": 2,
+    "requirements": [
+      {
+        "itemId": "crafted.hamper",
+        "quantity": 1
+      },
+      {
+        "tag": "fruit-crate",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.market"
+    ],
+    "rewardIds": [
+      "reward.order-market"
+    ]
+  },
+  {
+    "id": "order.farm",
+    "nameKey": "order.farm",
+    "repeatable": true,
+    "weight": 2,
+    "requirements": [
+      {
+        "itemId": "crafted.pie",
+        "quantity": 1
+      },
+      {
+        "itemId": "crafted.hamper",
+        "quantity": 1
+      },
+      {
+        "tag": "grain-bundle",
+        "quantity": 1
+      }
+    ],
+    "prerequisites": [
+      "project.market"
+    ],
+    "rewardIds": [
+      "reward.order-farm"
+    ]
+  }
+]

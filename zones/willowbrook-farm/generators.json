@@ -1,0 +1,66 @@
+[
+  {
+    "id": "generator.orchard",
+    "nameKey": "generator.orchard",
+    "assetId": "generator.orchard",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "orchard.pips",
+        "weight": 80
+      },
+      {
+        "itemId": "orchard.sapling",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "generator.timber",
+    "nameKey": "generator.timber",
+    "assetId": "generator.timber",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "timber.twigs",
+        "weight": 80
+      },
+      {
+        "itemId": "timber.logs",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "generator.grain",
+    "nameKey": "generator.grain",
+    "assetId": "generator.grain",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "grain.seed",
+        "weight": 80
+      },
+      {
+        "itemId": "grain.sprout",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "generator.dairy",
+    "nameKey": "generator.dairy",
+    "assetId": "generator.dairy",
+    "movable": true,
+    "outputs": [
+      {
+        "itemId": "dairy.pail",
+        "weight": 80
+      },
+      {
+        "itemId": "dairy.jug",
+        "weight": 20
+      }
+    ]
+  }
+]

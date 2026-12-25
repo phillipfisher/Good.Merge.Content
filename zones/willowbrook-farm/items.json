@@ -1,0 +1,404 @@
+[
+  {
+    "id": "orchard.pips",
+    "nameKey": "orchard.pips",
+    "assetId": "orchard.pips",
+    "category": "orchard",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "orchard.sapling",
+    "nameKey": "orchard.sapling",
+    "assetId": "orchard.sapling",
+    "category": "orchard",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "orchard.apple",
+    "nameKey": "orchard.apple",
+    "assetId": "orchard.apple",
+    "category": "orchard",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit"
+    ]
+  },
+  {
+    "id": "orchard.apple-basket",
+    "nameKey": "orchard.apple-basket",
+    "assetId": "orchard.apple-basket",
+    "category": "orchard",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-basket"
+    ]
+  },
+  {
+    "id": "orchard.apple-crate",
+    "nameKey": "orchard.apple-crate",
+    "assetId": "orchard.apple-crate",
+    "category": "orchard",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-crate"
+    ]
+  },
+  {
+    "id": "orchard.pear",
+    "nameKey": "orchard.pear",
+    "assetId": "orchard.pear",
+    "category": "orchard",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit"
+    ]
+  },
+  {
+    "id": "orchard.pear-basket",
+    "nameKey": "orchard.pear-basket",
+    "assetId": "orchard.pear-basket",
+    "category": "orchard",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-basket"
+    ]
+  },
+  {
+    "id": "orchard.pear-crate",
+    "nameKey": "orchard.pear-crate",
+    "assetId": "orchard.pear-crate",
+    "category": "orchard",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-crate"
+    ]
+  },
+  {
+    "id": "orchard.plum",
+    "nameKey": "orchard.plum",
+    "assetId": "orchard.plum",
+    "category": "orchard",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit"
+    ]
+  },
+  {
+    "id": "orchard.plum-basket",
+    "nameKey": "orchard.plum-basket",
+    "assetId": "orchard.plum-basket",
+    "category": "orchard",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-basket"
+    ]
+  },
+  {
+    "id": "orchard.plum-crate",
+    "nameKey": "orchard.plum-crate",
+    "assetId": "orchard.plum-crate",
+    "category": "orchard",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "fruit-crate"
+    ]
+  },
+  {
+    "id": "timber.twigs",
+    "nameKey": "timber.twigs",
+    "assetId": "timber.twigs",
+    "category": "timber",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "timber.logs",
+    "nameKey": "timber.logs",
+    "assetId": "timber.logs",
+    "category": "timber",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "timber.planks",
+    "nameKey": "timber.planks",
+    "assetId": "timber.planks",
+    "category": "timber",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "timber.frame",
+    "nameKey": "timber.frame",
+    "assetId": "timber.frame",
+    "category": "timber",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "timber.kit",
+    "nameKey": "timber.kit",
+    "assetId": "timber.kit",
+    "category": "timber",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "grain.seed",
+    "nameKey": "grain.seed",
+    "assetId": "grain.seed",
+    "category": "grain",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "grain.sprout",
+    "nameKey": "grain.sprout",
+    "assetId": "grain.sprout",
+    "category": "grain",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "grain.wheat",
+    "nameKey": "grain.wheat",
+    "assetId": "grain.wheat",
+    "category": "grain",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-crop"
+    ]
+  },
+  {
+    "id": "grain.wheat-bundle",
+    "nameKey": "grain.wheat-bundle",
+    "assetId": "grain.wheat-bundle",
+    "category": "grain",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-bundle"
+    ]
+  },
+  {
+    "id": "grain.wheat-crate",
+    "nameKey": "grain.wheat-crate",
+    "assetId": "grain.wheat-crate",
+    "category": "grain",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-crate"
+    ]
+  },
+  {
+    "id": "grain.corn",
+    "nameKey": "grain.corn",
+    "assetId": "grain.corn",
+    "category": "grain",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-crop"
+    ]
+  },
+  {
+    "id": "grain.corn-bundle",
+    "nameKey": "grain.corn-bundle",
+    "assetId": "grain.corn-bundle",
+    "category": "grain",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-bundle"
+    ]
+  },
+  {
+    "id": "grain.corn-crate",
+    "nameKey": "grain.corn-crate",
+    "assetId": "grain.corn-crate",
+    "category": "grain",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "grain-crate"
+    ]
+  },
+  {
+    "id": "dairy.pail",
+    "nameKey": "dairy.pail",
+    "assetId": "dairy.pail",
+    "category": "dairy",
+    "tier": 1,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "dairy.jug",
+    "nameKey": "dairy.jug",
+    "assetId": "dairy.jug",
+    "category": "dairy",
+    "tier": 2,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "dairy.butter",
+    "nameKey": "dairy.butter",
+    "assetId": "dairy.butter",
+    "category": "dairy",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-product"
+    ]
+  },
+  {
+    "id": "dairy.butter-bundle",
+    "nameKey": "dairy.butter-bundle",
+    "assetId": "dairy.butter-bundle",
+    "category": "dairy",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-bundle"
+    ]
+  },
+  {
+    "id": "dairy.butter-crate",
+    "nameKey": "dairy.butter-crate",
+    "assetId": "dairy.butter-crate",
+    "category": "dairy",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-crate"
+    ]
+  },
+  {
+    "id": "dairy.cheese",
+    "nameKey": "dairy.cheese",
+    "assetId": "dairy.cheese",
+    "category": "dairy",
+    "tier": 3,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-product"
+    ]
+  },
+  {
+    "id": "dairy.cheese-bundle",
+    "nameKey": "dairy.cheese-bundle",
+    "assetId": "dairy.cheese-bundle",
+    "category": "dairy",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-bundle"
+    ]
+  },
+  {
+    "id": "dairy.cheese-crate",
+    "nameKey": "dairy.cheese-crate",
+    "assetId": "dairy.cheese-crate",
+    "category": "dairy",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": [
+      "dairy-crate"
+    ]
+  },
+  {
+    "id": "crafted.fence",
+    "nameKey": "crafted.fence",
+    "assetId": "crafted.fence",
+    "category": "crafted",
+    "tier": 4,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "crafted.pie",
+    "nameKey": "crafted.pie",
+    "assetId": "crafted.pie",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "crafted.cornbread",
+    "nameKey": "crafted.cornbread",
+    "assetId": "crafted.cornbread",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  },
+  {
+    "id": "crafted.hamper",
+    "nameKey": "crafted.hamper",
+    "assetId": "crafted.hamper",
+    "category": "crafted",
+    "tier": 5,
+    "discoverable": true,
+    "recyclable": true,
+    "tags": []
+  }
+]

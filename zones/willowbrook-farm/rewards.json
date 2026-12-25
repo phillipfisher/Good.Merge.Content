@@ -1,0 +1,105 @@
+[
+  {
+    "id": "reward.timber",
+    "actions": [
+      {
+        "type": "unlockGenerator",
+        "generatorId": "generator.timber"
+      }
+    ]
+  },
+  {
+    "id": "reward.grain",
+    "actions": [
+      {
+        "type": "unlockGenerator",
+        "generatorId": "generator.grain"
+      }
+    ]
+  },
+  {
+    "id": "reward.storage",
+    "actions": [
+      {
+        "type": "addStorageSlots",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "reward.dairy",
+    "actions": [
+      {
+        "type": "unlockGenerator",
+        "generatorId": "generator.dairy"
+      },
+      {
+        "type": "addStorageSlots",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "reward.order-fruit",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 60
+      }
+    ]
+  },
+  {
+    "id": "reward.order-timber",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 80
+      }
+    ]
+  },
+  {
+    "id": "reward.order-harvest",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "id": "reward.order-dairy",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 90
+      }
+    ]
+  },
+  {
+    "id": "reward.order-bakery",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 150
+      }
+    ]
+  },
+  {
+    "id": "reward.order-market",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 175
+      }
+    ]
+  },
+  {
+    "id": "reward.order-farm",
+    "actions": [
+      {
+        "type": "awardPoints",
+        "quantity": 200
+      }
+    ]
+  }
+]

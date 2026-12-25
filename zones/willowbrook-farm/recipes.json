@@ -1,0 +1,466 @@
+[
+  {
+    "id": "merge.orchard.sapling",
+    "inputs": [
+      {
+        "itemId": "orchard.pips",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.sapling",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.apple-basket",
+    "inputs": [
+      {
+        "itemId": "orchard.apple",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.apple-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.apple-crate",
+    "inputs": [
+      {
+        "itemId": "orchard.apple-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.apple-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.pear-basket",
+    "inputs": [
+      {
+        "itemId": "orchard.pear",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.pear-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.pear-crate",
+    "inputs": [
+      {
+        "itemId": "orchard.pear-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.pear-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.plum-basket",
+    "inputs": [
+      {
+        "itemId": "orchard.plum",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.plum-basket",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.plum-crate",
+    "inputs": [
+      {
+        "itemId": "orchard.plum-basket",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.plum-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.orchard.harvest",
+    "inputs": [
+      {
+        "itemId": "orchard.sapling",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "orchard.apple",
+        "weight": 45
+      },
+      {
+        "itemId": "orchard.pear",
+        "weight": 35
+      },
+      {
+        "itemId": "orchard.plum",
+        "weight": 20
+      }
+    ],
+    "randomProtection": {
+      "mode": "activeOrderTarget",
+      "guaranteeAfterMisses": 4
+    }
+  },
+  {
+    "id": "merge.timber.logs",
+    "inputs": [
+      {
+        "itemId": "timber.twigs",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "timber.logs",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.timber.planks",
+    "inputs": [
+      {
+        "itemId": "timber.logs",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "timber.planks",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.timber.frame",
+    "inputs": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "timber.frame",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.timber.kit",
+    "inputs": [
+      {
+        "itemId": "timber.frame",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "timber.kit",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.sprout",
+    "inputs": [
+      {
+        "itemId": "grain.seed",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.sprout",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.wheat-bundle",
+    "inputs": [
+      {
+        "itemId": "grain.wheat",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.wheat-bundle",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.wheat-crate",
+    "inputs": [
+      {
+        "itemId": "grain.wheat-bundle",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.wheat-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.corn-bundle",
+    "inputs": [
+      {
+        "itemId": "grain.corn",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.corn-bundle",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.corn-crate",
+    "inputs": [
+      {
+        "itemId": "grain.corn-bundle",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.corn-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.grain.harvest",
+    "inputs": [
+      {
+        "itemId": "grain.sprout",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "grain.wheat",
+        "weight": 55
+      },
+      {
+        "itemId": "grain.corn",
+        "weight": 45
+      }
+    ],
+    "randomProtection": {
+      "mode": "activeOrderTarget",
+      "guaranteeAfterMisses": 3
+    }
+  },
+  {
+    "id": "merge.dairy.jug",
+    "inputs": [
+      {
+        "itemId": "dairy.pail",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.jug",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.dairy.butter-bundle",
+    "inputs": [
+      {
+        "itemId": "dairy.butter",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.butter-bundle",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.dairy.butter-crate",
+    "inputs": [
+      {
+        "itemId": "dairy.butter-bundle",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.butter-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.dairy.cheese-bundle",
+    "inputs": [
+      {
+        "itemId": "dairy.cheese",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.cheese-bundle",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.dairy.cheese-crate",
+    "inputs": [
+      {
+        "itemId": "dairy.cheese-bundle",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.cheese-crate",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.dairy.process",
+    "inputs": [
+      {
+        "itemId": "dairy.jug",
+        "quantity": 2
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "dairy.butter",
+        "weight": 55
+      },
+      {
+        "itemId": "dairy.cheese",
+        "weight": 45
+      }
+    ],
+    "randomProtection": {
+      "mode": "activeOrderTarget",
+      "guaranteeAfterMisses": 3
+    }
+  },
+  {
+    "id": "merge.crafted.fence",
+    "inputs": [
+      {
+        "itemId": "timber.planks",
+        "quantity": 1
+      },
+      {
+        "itemId": "grain.wheat-bundle",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.fence",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.pie",
+    "inputs": [
+      {
+        "tag": "fruit-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "grain.wheat-bundle",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.pie",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.cornbread",
+    "inputs": [
+      {
+        "itemId": "grain.corn-bundle",
+        "quantity": 1
+      },
+      {
+        "itemId": "dairy.butter",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.cornbread",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "merge.crafted.hamper",
+    "inputs": [
+      {
+        "tag": "fruit-basket",
+        "quantity": 1
+      },
+      {
+        "itemId": "dairy.cheese-bundle",
+        "quantity": 1
+      }
+    ],
+    "outputs": [
+      {
+        "itemId": "crafted.hamper",
+        "weight": 1
+      }
+    ]
+  }
+]
